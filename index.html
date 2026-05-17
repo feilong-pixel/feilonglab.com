@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feilong Lab - Local-first Tools & Transparent Systems</title>
+  <meta name="description" content="Feilong Lab builds local-first tools, transparent systems, and human-controlled workflows." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="logo" aria-hidden="true"></span>
+        <span>Feilong Lab</span>
+      </a>
+      <div class="nav-actions">
+        <a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a>
+        <a class="nav-link" href="#philosophy" data-i18n="nav.philosophy">Philosophy</a>
+        <select id="langSelect" aria-label="Language">
+          <option value="en">English</option>
+          <option value="zh">中文</option>
+          <option value="ja">日本語</option>
+        </select>
+        <a class="btn btn-secondary" href="https://github.com/feilong-pixel" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge" data-i18n="hero.badge">Local-first engineering lab</div>
+          <h1 data-i18n="hero.title">Tools that stay understandable, controllable, and recoverable.</h1>
+          <p class="lead" data-i18n="hero.lead">Feilong Lab builds local-first utilities for people who want transparent systems instead of black-box automation.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="hero.ctaPrimary">View projects</a>
+            <a class="btn btn-secondary" href="https://github.com/feilong-pixel" target="_blank" rel="noopener" data-i18n="hero.ctaSecondary">Open GitHub</a>
+          </div>
+          <p class="note" data-i18n="hero.note">非弄实验室 · 非要弄明白。</p>
+        </div>
+        <div class="lab-card" aria-label="Feilong Lab preview">
+          <div class="lab-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+          <div class="lab-body">
+            <div class="lab-title">Feilong Lab</div>
+            <div class="lab-subtitle">非弄实验室</div>
+            <div class="terminal-line">$ local-first tools</div>
+            <div class="terminal-line">$ transparent systems</div>
+            <div class="terminal-line">$ human control</div>
+            <div class="terminal-line">$ recoverable workflows</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-title">
+          <h2 data-i18n="projects.title">Project family</h2>
+          <p data-i18n="projects.lead">A small collection of local-first tools for photo browsing, media organization, system cleanup review, and traceable file operations.</p>
+        </div>
+        <div class="cards">
+          <article class="card featured">
+            <div class="icon">🖼️</div>
+            <h3>ZeroTrace Browser</h3>
+            <p data-i18n="projects.browser">A local-first photo browser and organizer focused on controlled browsing, safe delete, duplicate review, and explicit file operations.</p>
+            <div class="card-links">
+              <a href="https://zerotracephoto.com" target="_blank" rel="noopener">Website</a>
+              <a href="https://github.com/feilong-pixel/ZeroTraceBrowser" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+          <article class="card featured">
+            <div class="icon">🛡️</div>
+            <h3>ZeroTrace Engine</h3>
+            <p data-i18n="projects.engine">A reversible cleanup review workspace for Windows cleanup candidates, duplicate files, registry traces, recycle, restore, and audit records.</p>
+            <div class="card-links"><a href="https://github.com/feilong-pixel/ZeroTraceEngine" target="_blank" rel="noopener">GitHub</a></div>
+          </article>
+          <article class="card">
+            <div class="icon">🗂️</div>
+            <h3>Media Archive Organizer</h3>
+            <p data-i18n="projects.media">An advanced media archiving tool with date-based organization, strict hash matching, perceptual duplicate detection, and traceable logs.</p>
+            <div class="card-links"><a href="https://github.com/feilong-pixel/MediaArchiveOrganizer" target="_blank" rel="noopener">GitHub</a></div>
+          </article>
+          <article class="card">
+            <div class="icon">📁</div>
+            <h3>ImageOrganizer</h3>
+            <p data-i18n="projects.image">An earlier image and video organizer that sorts files by EXIF time or file modified time into year, month, and day folders.</p>
+            <div class="card-links"><a href="https://github.com/feilong-pixel/ImageOrganizer" target="_blank" rel="noopener">GitHub</a></div>
+          </article>
+          <article class="card">
+            <div class="icon">🌐</div>
+            <h3>feilonglab.com</h3>
+            <p data-i18n="projects.site">The public entry point for Feilong Lab, project links, and the shared engineering philosophy behind the tools.</p>
+            <div class="card-links"><a href="https://github.com/feilong-pixel/feilonglab.com" target="_blank" rel="noopener">GitHub</a></div>
+          </article>
+          <article class="card">
+            <div class="icon">🧪</div>
+            <h3 data-i18n="projects.more.title">More experiments</h3>
+            <p data-i18n="projects.more.text">Feilong Lab may grow with more local AI utilities, desktop tools, and transparent workflows over time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="philosophy">
+      <div class="container">
+        <div class="philosophy">
+          <div>
+            <h2 data-i18n="philosophy.title">Engineering over magic.</h2>
+            <p data-i18n="philosophy.text">The goal is not to hide behavior behind a beautiful button. The goal is to make operations visible, intentional, and recoverable.</p>
+          </div>
+          <div class="principles">
+            <div class="principle" data-i18n="principles.local">Local-first by default</div>
+            <div class="principle" data-i18n="principles.cloud">No unnecessary cloud dependency</div>
+            <div class="principle" data-i18n="principles.blackbox">No black-box automation</div>
+            <div class="principle" data-i18n="principles.control">Explicit user control</div>
+            <div class="principle" data-i18n="principles.recover">Recoverable workflows over irreversible actions</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 Feilong Lab · 非弄实验室</span>
+      <a href="https://github.com/feilong-pixel" target="_blank" rel="noopener">github.com/feilong-pixel</a>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        "nav.projects": "Projects", "nav.philosophy": "Philosophy", "hero.badge": "Local-first engineering lab", "hero.title": "Tools that stay understandable, controllable, and recoverable.", "hero.lead": "Feilong Lab builds local-first utilities for people who want transparent systems instead of black-box automation.", "hero.ctaPrimary": "View projects", "hero.ctaSecondary": "Open GitHub", "hero.note": "非弄实验室 · 非要弄明白。", "projects.title": "Project family", "projects.lead": "A small collection of local-first tools for photo browsing, media organization, system cleanup review, and traceable file operations.", "projects.browser": "A local-first photo browser and organizer focused on controlled browsing, safe delete, duplicate review, and explicit file operations.", "projects.engine": "A reversible cleanup review workspace for Windows cleanup candidates, duplicate files, registry traces, recycle, restore, and audit records.", "projects.media": "An advanced media archiving tool with date-based organization, strict hash matching, perceptual duplicate detection, and traceable logs.", "projects.image": "An earlier image and video organizer that sorts files by EXIF time or file modified time into year, month, and day folders.", "projects.site": "The public entry point for Feilong Lab, project links, and the shared engineering philosophy behind the tools.", "projects.more.title": "More experiments", "projects.more.text": "Feilong Lab may grow with more local AI utilities, desktop tools, and transparent workflows over time.", "philosophy.title": "Engineering over magic.", "philosophy.text": "The goal is not to hide behavior behind a beautiful button. The goal is to make operations visible, intentional, and recoverable.", "principles.local": "Local-first by default", "principles.cloud": "No unnecessary cloud dependency", "principles.blackbox": "No black-box automation", "principles.control": "Explicit user control", "principles.recover": "Recoverable workflows over irreversible actions"
+      },
+      zh: {
+        "nav.projects": "项目", "nav.philosophy": "理念", "hero.badge": "本地优先工程实验室", "hero.title": "做看得懂、控得住、可恢复的工具。", "hero.lead": "Feilong Lab / 非弄实验室，专注于本地优先工具和透明系统，不把关键操作藏进黑盒自动化。", "hero.ctaPrimary": "查看项目", "hero.ctaSecondary": "打开 GitHub", "hero.note": "非弄实验室 · 非要弄明白。", "projects.title": "项目体系", "projects.lead": "围绕本地照片浏览、媒体归档、系统清理审查和可追踪文件操作的一组小型工具。", "projects.browser": "本地优先的图片浏览与整理工具，专注可控浏览、安全删除、重复图片审查和明确的文件操作。", "projects.engine": "面向 Windows 清理候选项、重复文件和注册表痕迹的可逆审查工作台，支持回收、恢复和审计记录。", "projects.media": "高级媒体归档工具，支持按日期整理、严格哈希匹配、感知重复检测和可追踪日志。", "projects.image": "早期图片与视频整理工具，根据 EXIF 时间或文件修改时间整理到年月日目录。", "projects.site": "Feilong Lab 的公开入口，集中展示项目链接和这些工具背后的工程理念。", "projects.more.title": "更多实验", "projects.more.text": "未来可能继续扩展本地 AI 工具、桌面工具和透明工作流。", "philosophy.title": "工程清晰，而不是魔法。", "philosophy.text": "目标不是把行为藏在漂亮按钮后面，而是让操作可见、可确认、可恢复。", "principles.local": "默认本地优先", "principles.cloud": "不依赖不必要的云端", "principles.blackbox": "不做黑盒自动化", "principles.control": "用户明确控制", "principles.recover": "优先可恢复流程，而不是不可逆操作"
+      },
+      ja: {
+        "nav.projects": "プロジェクト", "nav.philosophy": "理念", "hero.badge": "ローカル優先のエンジニアリングラボ", "hero.title": "理解でき、制御でき、復元できるツールを作る。", "hero.lead": "Feilong Lab は、ブラックボックスな自動化ではなく、透明性のあるローカル優先ツールを作る個人エンジニアリングラボです。", "hero.ctaPrimary": "プロジェクトを見る", "hero.ctaSecondary": "GitHub を開く", "hero.note": "非弄実験室 · どうしても理解したい。", "projects.title": "プロジェクト群", "projects.lead": "写真閲覧、メディア整理、システムクリーンアップ確認、追跡可能なファイル操作のためのローカル優先ツール群です。", "projects.browser": "制御された閲覧、安全な削除、重複確認、明示的なファイル操作に集中したローカル優先の写真ブラウザ兼整理ツールです。", "projects.engine": "Windows のクリーンアップ候補、重複ファイル、レジストリ痕跡を確認し、退避、復元、監査記録を扱う可逆的なワークスペースです。", "projects.media": "日付ベース整理、厳密なハッシュ照合、感知ハッシュによる重複検出、追跡可能なログに対応した高度なメディア整理ツールです。", "projects.image": "EXIF 時刻またはファイル更新時刻に基づいて、画像と動画を年月日フォルダへ整理する初期ツールです。", "projects.site": "Feilong Lab の公開入口として、プロジェクトリンクと共通するエンジニアリング理念をまとめます。", "projects.more.title": "さらなる実験", "projects.more.text": "今後、ローカル AI ユーティリティ、デスクトップツール、透明性のあるワークフローへ広がる可能性があります。", "philosophy.title": "魔法よりも、明確なエンジニアリング。", "philosophy.text": "目的は、美しいボタンの裏に動作を隠すことではありません。操作を見える形にし、意図的に実行でき、復元可能にすることです。", "principles.local": "デフォルトでローカル優先", "principles.cloud": "不要なクラウド依存を避ける", "principles.blackbox": "ブラックボックス自動化をしない", "principles.control": "ユーザーが明示的に制御する", "principles.recover": "不可逆操作より復元可能な流れを優先"
+      }
+    };
+    const langSelect = document.getElementById("langSelect");
+    function applyLanguage(lang) {
+      const dict = translations[lang] || translations.en;
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      localStorage.setItem("feilonglab-site-lang", lang);
+    }
+    const savedLang = localStorage.getItem("feilonglab-site-lang");
+    const browserLang = navigator.language.startsWith("ja") ? "ja" : navigator.language.startsWith("zh") ? "zh" : "en";
+    const initialLang = savedLang || browserLang;
+    langSelect.value = initialLang;
+    applyLanguage(initialLang);
+    langSelect.addEventListener("change", (event) => applyLanguage(event.target.value));
+  </script>
+</body>
+</html>
